@@ -20,10 +20,14 @@ concept** — *assess / prepare / confirm **before** acting* — lighting up acr
 languages at once:
 
 ```
-PROMOTED (the "verify" word):  Before  @Before  before  preliminary  Initial  Assess
-                               先  まずは  먼저  第一步  初步  先行  确认  准备工作
-SUPPRESSED (its antonym):      change  modify  修改  different  directly
+PROMOTED (the "verify" word):  before  Before  @Before  BeforeEach  prior  early
+                               prepare  precede  predecessor  przed  importance  的重要性
+SUPPRESSED (its antonym):      modify  修改  更改  改  upgrade  đổi  change
 ```
+
+(Exact tokens vary with model and params, but the *concept* is stable: a language-agnostic
+"establish/prepare **before** acting", lighting up test hooks like `@Before`/`BeforeEach`
+and the same idea across English, Chinese, Polish, Vietnamese.)
 
 And it's **causal**: the same direction, injected at layer 18, shifts behavior ~8σ more
 than equal-norm random directions. The effect is **scale-emergent** — it's there at 7B,
